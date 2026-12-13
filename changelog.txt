@@ -1,0 +1,6 @@
+Quartermaster 1.0.0
+
+- Rank your rifles (1st to 3rd choice) and revolvers (1st and 2nd) in Options > Gameplay. Joining a regiment, changing
+  company or class picks the best-ranked weapon the class offers, and the deployment screen shows it selected.
+- A weapon you pick by hand holds for the rest of the round, ahead of your ranking.
+- After carrying the colours, the guns you had before come back.

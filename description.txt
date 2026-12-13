@@ -1,0 +1,5 @@
+Quartermaster picks your guns for you. Rank your rifles 1st to 3rd and your revolvers 1st and 2nd in Options > Gameplay, and whenever you join a regiment, switch company or change class, it takes the best one on your list that the class can carry, as if you'd clicked it yourself.
+
+Pick something else by hand and that pick holds for the rest of the round. Pick up the colours and drop them again, and you get back the gun you had before.
+
+Install it like any mod through the Mod Manager, or extract the zip into your War of Rights folder: it puts Quartermaster.dll in bin\win_x64\mods, with the WoR Mod Loader (winmm.dll) that loads it. It works on its own and alongside the other mods. It finds what it needs in the game each time the game starts, so most game updates don't break it; if one does, it turns itself off until it's updated.
